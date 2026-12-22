@@ -76,6 +76,7 @@ Parse the JSON response to get the list of `.json` files. Extract the pack names
 | spanish-incantations | Programmer spells & dev humor (ES) | "Invocando daemons", "Culpando a git" |
 | colombian-spanish | Colombian Spanish slang & regions | "Tomando tinto", "Joropeando" |
 | rubber-duck | Rubber-duck debugging | "Explaining it to the duck", "Waiting for the duck's verdict" |
+| korean | Korean verbs & dev humor (KO) | "몰입하는 중", "버그 쫓는 중" |
 
 If a pack exists in the fetched list but is not in this table, still show it (with no description).
 
